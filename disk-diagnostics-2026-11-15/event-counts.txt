@@ -1,0 +1,13 @@
+﻿
+Name                                             Count
+----                                             -----
+disk, 7                                           5006
+Microsoft-Windows-WER-SystemErrorReporting, 1001     2
+Microsoft-Windows-Ntfs, 98                          84
+volmgr, 162                                          2
+stornvme, 129                                        2
+Microsoft-Windows-WHEA-Logger, 3                     1
+volmgr, 161                                          1
+
+
+
